@@ -5,16 +5,16 @@
 </p>
 
 <p align="center">
-  <a href="https://essencemepull.github.io/crypto-trading-telegram-bot/">
+  <a href="https://BetaCrabBoom.github.io/crypto-trading-telegram-bot/">
     <img src="https://img.shields.io/badge/🌐_Official_Website-Visit-blue?style=for-the-badge&logo=github&logoColor=white" alt="Official Website" />
   </a>
   <img src="https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="License">
   <img src="https://img.shields.io/badge/platform-Windows%20(x64)%20%7C%20Linux%20%26%20macOS%20soon-orange?style=for-the-badge" alt="Platform">
   <img src="https://img.shields.io/badge/python-3.10%2B-yellow?style=for-the-badge&logo=python" alt="Python">
-  <img src="https://img.shields.io/github/stars/Essencemepull/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Stars">
-  <img src="https://img.shields.io/github/issues/Essencemepull/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Issues">
-  <img src="https://img.shields.io/github/forks/Essencemepull/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Forks">
+  <img src="https://img.shields.io/github/stars/BetaCrabBoom/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Stars">
+  <img src="https://img.shields.io/github/issues/BetaCrabBoom/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Issues">
+  <img src="https://img.shields.io/github/forks/BetaCrabBoom/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Forks">
 </p>
 
 Automated crypto trading bot with low-fee transfers, configurable strategies, and multi-exchange support. Trade major cryptocurrencies on Binance, Bybit, OKX, Kraken, and Coinbase via Telegram. Fast, secure, non-custodial trading tool for Windows, Linux, and macOS.
@@ -50,7 +50,7 @@ Compared to standard exchange fees (0.5%–2%), this represents significant savi
 
 ### From source (developers)
 
-    git clone https://github.com/Essencemepull/crypto-trading-telegram-bot.git
+    git clone https://github.com/BetaCrabBoom/crypto-trading-telegram-bot.git
     cd crypto-trading-telegram-bot
     python -m venv venv
     source venv/bin/activate  # Windows: venv\Scripts\activate
@@ -61,7 +61,7 @@ Compared to standard exchange fees (0.5%–2%), this represents significant savi
 
 ### From release (end users)
 
-1. Go to [Releases](https://github.com/Essencemepull/crypto-trading-telegram-bot/releases)
+1. Go to [Releases](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot/releases)
 2. Download the latest `.exe` file for your OS
 3. Run it and follow the on-screen instructions
 4. Open the Telegram bot chat and start trading!
@@ -169,15 +169,15 @@ The bot adapts automatically to any valid pair.
 
 ## 📬 Contact
 
-- 🌐 **Website**: https://essencemepull.github.io/crypto-trading-telegram-bot/
-- GitHub: [@Essencemepull](https://github.com/Essencemepull)
+- 🌐 **Website**: https://BetaCrabBoom.github.io/crypto-trading-telegram-bot/
+- GitHub: [@BetaCrabBoom](https://github.com/BetaCrabBoom)
 - Security: security@vaultedgelabs.com
 
 ## 🤝 Contributing
 
 Contributions to **code, documentation, translations, bug reports, and feature requests** are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). For major changes, open an issue first to discuss your idea.
 
-👉 [Issues](https://github.com/Essencemepull/crypto-trading-telegram-bot/issues) | [Pull Requests](https://github.com/Essencemepull/crypto-trading-telegram-bot/pulls)
+👉 [Issues](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot/issues) | [Pull Requests](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot/pulls)
 
 ## License
 
