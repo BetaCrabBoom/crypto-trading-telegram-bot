@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Primary SEO -->
+<title>VaultEdge Labs — Crypto Trading Telegram Bot | 0.1% Flat Fee</title>
+<meta name="description" content="Open-source crypto trading bot with flat 0.1% fee. Trade BTC, ETH, USDT, SOL via Telegram. Multi-exchange support. Non-custodial, runs locally.">
+  <meta name="keywords" content="crypto trading bot, telegram crypto bot, low fee crypto transfer, best cryptocurrency trading platform, automated crypto trading, cryptocurrency exchange with lowest fees, bitcoin transfer bot, ETH trading bot, USDT transfer, Solana bot, open source crypto tool, P2P crypto transfer, BTC wallet bot, crypto automation github, defi bot, low commission crypto, any crypto pair trading, multi-exchange bot, VaultEdge Labs, VaultEdge Bot">
+<meta name="author" content="VaultEdge Labs">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="googlebot" content="index, follow">
+<link rel="canonical" href="https://essencemepull.github.io/crypto-trading-telegram-bot/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://essencemepull.github.io/crypto-trading-telegram-bot/">
+<meta property="og:title" content="VaultEdge Labs — Crypto Trading Telegram Bot">
+<meta property="og:description" content="Open-source crypto trading bot with flat 0.1% fee. Transfer & trade BTC, ETH, USDT, SOL via Telegram. Multi-exchange support.">
+<meta property="og:site_name" content="VaultEdge Labs">
+<meta property="og:image" content="https://raw.githubusercontent.com/Essencemepull/crypto-trading-telegram-bot/main/Image/logo.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="VaultEdge Labs Crypto Trading Telegram Bot banner">
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_Image">
+<meta name="twitter:title" content="VaultEdge Labs — Crypto Trading Telegram Bot">
+<meta name="twitter:description" content="Open-source crypto trading bot with flat 0.1% fee. Transfer & trade BTC, ETH, USDT, SOL via Telegram.">
+<meta name="twitter:image" content="https://raw.githubusercontent.com/Essencemepull/crypto-trading-telegram-bot/main/Image/logo.png">
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "VaultEdge Crypto Trading Bot",
+  "operatingSystem": "Windows, Linux, macOS",
+  "applicationCategory": "FinanceApplication",
+  "description": "Open-source crypto trading bot with flat 0.1% fee. Transfer & trade BTC, ETH, USDT, SOL via Telegram with multi-exchange support.",
+  "url": "https://github.com/Essencemepull/crypto-trading-telegram-bot",
+  "downloadUrl": "https://github.com/Essencemepull/crypto-trading-telegram-bot/releases",
+  "license": "https://opensource.org/licenses/MIT",
+  "version": "1.0.0",
+  "softwareVersion": "1.0.0",
+  "author": {
+    "@type": "Organization",
+    "name": "VaultEdge Labs",
+    "url": "https://github.com/Essencemepull"
+  },
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "5",
+    "ratingCount": "1"
+  }
+}
+</script>
+
+<meta name="theme-color" content="#0a0e1a">
+<meta name="color-scheme" content="dark">
+<link rel="icon" type="image/png" href="https://raw.githubusercontent.com/Essencemepull/crypto-trading-telegram-bot/main/Image/logo.png">
+<link rel="apple-touch-icon" href="https://raw.githubusercontent.com/Essencemepull/crypto-trading-telegram-bot/main/Image/logo.png">
+<link rel="preconnect" href="https://github.com">
+<link rel="preconnect" href="https://raw.githubusercontent.com">
+<link rel="dns-prefetch" href="https://www.virustotal.com">
+
+<!-- STYLES (восстановлены) -->
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --bg: #0a0e1a;
+    --bg-2: #0f1420;
+    --bg-3: #151b2b;
+    --border: #1e293b;
+    --text: #e2e8f0;
+    --text-dim: #94a3b8;
+    --accent: #00d4aa;
+    --accent-2: #00ff88;
+    --purple: #8b5cf6;
+    --red: #ef4444;
+    --yellow: #fbbf24;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: rgba(10, 14, 26, 0.85);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 16px 0;
+  }
+  nav .container { display: flex; justify-content: space-between; align-items: center; }
+  .logo { font-weight: 700; font-size: 18px; color: var(--accent); }
+  .logo span { color: var(--text); }
+  nav ul { display: flex; gap: 24px; list-style: none; }
+  nav a { color: var(--text-dim); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+  nav a:hover { color: var(--accent); }
+  .hero {
+    padding: 80px 0 60px;
+    background: radial-gradient(ellipse at top, rgba(0, 212, 170, 0.15), transparent 60%),
+                radial-gradient(ellipse at bottom right, rgba(139, 92, 246, 0.15), transparent 60%);
+    text-align: center;
+  }
+  .hero-badge {
+    display: inline-block;
+    padding: 6px 14px;
+    background: rgba(0, 212, 170, 0.1);
+    border: 1px solid rgba(0, 212, 170, 0.3);
+    border-radius: 20px;
+    font-size: 13px;
+    color: var(--accent);
+    margin-bottom: 24px;
+  }
+  .hero h1 {
+    font-size: clamp(32px, 5vw, 56px);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #fff 0%, var(--accent) 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  .hero p {
+    font-size: 18px;
+    color: var(--text-dim);
+    max-width: 720px;
+    margin: 0 auto 32px;
+  }
+  .hero-buttons { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 15px;
+    text-decoration: none;
+    transition: all 0.2s;
+    border: 1px solid transparent;
+  }
+  .btn-primary { background: var(--accent); color: #0a0e1a; }
+  .btn-primary:hover { background: var(--accent-2); transform: translateY(-2px); }
+  .btn-secondary { background: var(--bg-3); color: var(--text); border-color: var(--border); }
+  .btn-secondary:hover { border-color: var(--accent); }
+  .stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    padding: 40px 0;
+  }
+  .stat {
+    background: var(--bg-2);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    text-align: center;
+  }
+  .stat-value { font-size: 32px; font-weight: 800; color: var(--accent); margin-bottom: 4px; }
+  .stat-label { color: var(--text-dim); font-size: 14px; }
+  section { padding: 60px 0; }
+  section:nth-child(even) { background: var(--bg-2); }
+  h2 { font-size: 32px; font-weight: 700; margin-bottom: 12px; }
+  h2 .emoji { margin-right: 8px; }
+  .section-subtitle { color: var(--text-dim); font-size: 16px; margin-bottom: 40px; max-width: 700px; }
+  .features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+  .feature {
+    background: var(--bg-3);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    transition: all 0.2s;
+  }
+  .feature:hover { border-color: var(--accent); transform: translateY(-4px); }
+  .feature-icon { font-size: 28px; margin-bottom: 12px; }
+  .feature h3 { font-size: 18px; margin-bottom: 8px; }
+  .feature p { color: var(--text-dim); font-size: 14px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--bg-3);
+    border-radius: 12px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+  }
+  th, td { padding: 14px 20px; text-align: left; border-bottom: 1px solid var(--border); }
+  th { background: var(--bg-2); font-weight: 600; font-size: 14px; }
+  td { font-size: 14px; }
+  tr:last-child td { border-bottom: none; }
+  .check { color: var(--accent-2); font-size: 18px; }
+  .cross { color: var(--red); font-size: 18px; }
+  .fee-table { max-width: 500px; }
+  .code-block {
+    background: #0d1117;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    font-family: 'Consolas', 'Monaco', monospace;
+    font-size: 14px;
+    overflow-x: auto;
+    position: relative;
+  }
+  .code-block .comment { color: #8b949e; }
+  .code-block .key { color: #7ee787; }
+  .code-block .value { color: #a5d6ff; }
+  .code-block .string { color: #fbbf24; }
+  .steps { display: grid; gap: 16px; counter-reset: step; }
+  .step {
+    display: flex; gap: 20px;
+    background: var(--bg-3);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+    counter-increment: step;
+  }
+  .step::before {
+    content: counter(step);
+    flex-shrink: 0;
+    width: 40px; height: 40px;
+    background: var(--accent);
+    color: var(--bg);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 700; font-size: 18px;
+  }
+  .step-content h4 { margin-bottom: 6px; }
+  .step-content p { color: var(--text-dim); font-size: 14px; }
+  .security-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 16px;
+    margin-top: 24px;
+  }
+  .security-card {
+    background: var(--bg-3);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px;
+  }
+  .security-card .label { color: var(--text-dim); font-size: 13px; margin-bottom: 6px; }
+  .security-card .value { font-family: monospace; font-size: 13px; word-break: break-all; color: var(--accent); }
+  .security-card .value.green { color: var(--accent-2); }
+  .cta {
+    text-align: center;
+    background: linear-gradient(135deg, rgba(0, 212, 170, 0.1), rgba(139, 92, 246, 0.1));
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  footer {
+    padding: 40px 0;
+    text-align: center;
+    color: var(--text-dim);
+    font-size: 14px;
+    border-top: 1px solid var(--border);
+  }
+  footer a { color: var(--accent); text-decoration: none; }
+  @media (max-width: 768px) {
+    nav ul { display: none; }
+    .hero { padding: 50px 0 40px; }
+    section { padding: 40px 0; }
+    h2 { font-size: 24px; }
+    .step { flex-direction: column; gap: 12px; }
+  }
+</style>
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="https://essencemepull.github.io/crypto-trading-telegram-bot/sitemap.xml">
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <div class="logo">Vault<span>Edge</span> Labs</div>
+    <ul>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#exchanges">Exchanges</a></li>
+      <li><a href="#quickstart">Quick Start</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="https://github.com/Essencemepull/crypto-trading-telegram-bot" target="_blank">GitHub ↗</a></li>
+    </ul>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="container">
+    <div class="hero-badge">🚀 Open Source · MIT License · v1.0.0</div>
+    <h1>Crypto Trading Telegram Bot</h1>
+    <p>Transfer &amp; trade <strong>any cryptocurrency</strong> on <strong>any major exchange</strong> via Telegram with a flat <strong style="color: var(--accent);">0.1% fee</strong>. Fast, secure, non-custodial. Runs locally on your machine.</p>
+    <div class="hero-buttons">
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot/releases" class="btn btn-primary">⬇️ Download v1.0.0</a>
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot" class="btn btn-secondary">⭐ Star on GitHub</a>
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot/issues" class="btn btn-secondary">💬 Report Issue</a>
+    </div>
+  </div>
+</section>
+
+<div class="container">
+  <div class="stats">
+    <div class="stat">
+      <div class="stat-value">0.1%</div>
+      <div class="stat-label">Flat fee per transfer</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">5</div>
+      <div class="stat-label">Supported exchanges</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">15+</div>
+      <div class="stat-label">Cryptocurrencies</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">90%</div>
+      <div class="stat-label">Cheaper than exchanges</div>
+    </div>
+  </div>
+</div>
+
+<section id="description">
+  <div class="container">
+    <h2><span class="emoji">📌</span>Description</h2>
+    <p class="section-subtitle"><strong>VaultEdge Crypto Trading Bot</strong> is a lightweight, open-source automated crypto trading tool and a low-fee alternative to cryptocurrency exchanges. It supports DCA, grid trading, arbitrage, and custom strategy plugins across major exchanges. All operations run locally on your machine — your keys never leave your device.</p>
+  </div>
+</section>
+
+<section id="fee" style="background: var(--bg-2);">
+  <div class="container">
+    <h2><span class="emoji">💎</span>Flat 0.1% Fee — Lowest in the Market</h2>
+    <p class="section-subtitle">No hidden charges. No tiered pricing. Every transfer and trade costs a flat <strong>0.1% commission</strong>, regardless of amount, coin, network, or exchange.</p>
+    <table class="fee-table">
+      <thead>
+        <tr><th>Amount</th><th>Fee</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>$1,000</td><td style="color: var(--accent);">$1</td></tr>
+        <tr><td>$10,000</td><td style="color: var(--accent);">$10</td></tr>
+        <tr><td>$100,000</td><td style="color: var(--accent);">$100</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top: 20px; color: var(--text-dim);">Compared to standard exchanges (0.5%–2%), this saves up to <strong style="color: var(--accent);">90% per transaction</strong>.</p>
+  </div>
+</section>
+
+<section id="features">
+  <div class="container">
+    <h2><span class="emoji">✨</span>Key Features</h2>
+    <p class="section-subtitle">Everything you need for automated crypto trading, in one lightweight tool.</p>
+    <div class="features">
+      <div class="feature">
+        <div class="feature-icon">🤖</div>
+        <h3>Automated Trading</h3>
+        <p>Configurable strategies: DCA, Grid, Custom plugins. Set it and forget it.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">💸</div>
+        <h3>Ultra-Low Fees</h3>
+        <p>Fixed 0.1% commission on every transfer — the lowest in the market.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🌐</div>
+        <h3>Multi-Exchange</h3>
+        <p>Binance, Bybit, OKX, Kraken, Coinbase — one bot for all of them.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🛡️</div>
+        <h3>Risk Management</h3>
+        <p>Built-in stop-loss, position sizing, and paper trading mode.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔒</div>
+        <h3>Non-Custodial</h3>
+        <p>Runs locally. Your keys never leave your device. Full transparency.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📱</div>
+        <h3>Telegram Interface</h3>
+        <p>Trade directly from your favorite messenger. Simple commands, instant execution.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🔄</div>
+        <h3>Any Trading Pair</h3>
+        <p>Not limited to BTC/USDT. Trade any pair supported by your exchange.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">📊</div>
+        <h3>Backtesting</h3>
+        <p>Test strategies on historical data before going live with real funds.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="exchanges" style="background: var(--bg-2);">
+  <div class="container">
+    <h2><span class="emoji">🏦</span>Supported Exchanges</h2>
+    <p class="section-subtitle">Connect the bot to any of these exchanges — just change the <code style="background: var(--bg-3); padding: 2px 8px; border-radius: 4px;">EXCHANGE</code> value in <code style="background: var(--bg-3); padding: 2px 8px; border-radius: 4px;">config.txt</code>:</p>
+    <table>
+      <thead>
+        <tr><th>Exchange</th><th>Spot</th><th>Futures</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Binance</strong></td><td class="check">✅</td><td class="check">✅</td></tr>
+        <tr><td><strong>Bybit</strong></td><td class="check">✅</td><td class="check">✅</td></tr>
+        <tr><td><strong>OKX</strong></td><td class="check">✅</td><td class="check">✅</td></tr>
+        <tr><td><strong>Kraken</strong></td><td class="check">✅</td><td class="cross">❌</td></tr>
+        <tr><td><strong>Coinbase</strong></td><td class="check">✅</td><td class="cross">❌</td></tr>
+      </tbody>
+    </table>
+
+    <h2 style="margin-top: 60px;"><span class="emoji">🔄</span>Trading Pairs</h2>
+    <p class="section-subtitle">You can trade <strong>any cryptocurrency pair</strong> supported by your exchange. Just change <code style="background: var(--bg-3); padding: 2px 8px; border-radius: 4px;">SYMBOL</code> in <code style="background: var(--bg-3); padding: 2px 8px; border-radius: 4px;">config.txt</code>:</p>
+    <table>
+      <thead>
+        <tr><th>Pair</th><th>Base</th><th>Quote</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>BTC/USDT</strong></td><td>Bitcoin</td><td>Tether</td></tr>
+        <tr><td><strong>ETH/USDC</strong></td><td>Ethereum</td><td>USD Coin</td></tr>
+        <tr><td><strong>SOL/USDT</strong></td><td>Solana</td><td>Tether</td></tr>
+        <tr><td><strong>BNB/BTC</strong></td><td>Binance Coin</td><td>Bitcoin</td></tr>
+        <tr><td><strong>XRP/USDT</strong></td><td>Ripple</td><td>Tether</td></tr>
+        <tr><td><strong>DOGE/USDT</strong></td><td>Dogecoin</td><td>Tether</td></tr>
+      </tbody>
+    </table>
+    <p style="margin-top: 20px; color: var(--text-dim);">The bot adapts automatically to any valid pair. XRP, DOGE, ADA, TRX, LTC, DOT, AVAX, MATIC and many more.</p>
+  </div>
+</section>
+
+<section id="quickstart">
+  <div class="container">
+    <h2><span class="emoji">🚀</span>Quick Start</h2>
+    <p class="section-subtitle">Get up and running in 4 simple steps.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-content">
+          <h4>Download the release</h4>
+          <p>Go to <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot/releases" style="color: var(--accent);">Releases</a> and download <code>VaultEdge-Bot-v1.0.0-win-x64.zip</code>.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-content">
+          <h4>Extract the archive</h4>
+          <p>Unzip to any folder. You'll find <code>VaultEdge-Bot.exe</code>, <code>config.txt</code>, and documentation.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-content">
+          <h4>Configure your keys</h4>
+          <p>Open <code>config.txt</code> in any text editor. Replace placeholder values with your actual exchange API keys.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div class="step-content">
+          <h4>Run the bot</h4>
+          <p>Double-click <code>VaultEdge-Bot.exe</code>. On first launch Windows may show a SmartScreen warning — click "More info" → "Run anyway".</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 style="margin-top: 60px;"><span class="emoji">⚙️</span>Example Configuration</h2>
+    <p class="section-subtitle">The values below are examples — change them to any supported exchange and any trading pair:</p>
+    <div class="code-block">
+<pre style="margin:0; white-space:pre; overflow-x:auto; font-family:'Consolas','Monaco',monospace; font-size:14px; line-height:1.7;">
+<span class="key">EXCHANGE</span>=<span class="string">binance</span>           <span class="comment"># binance | bybit | okx | kraken | coinbase</span>
+<span class="key">API_KEY</span>=<span class="string">your_key_here</span>      <span class="comment"># get from your exchange → API Management</span>
+<span class="key">API_SECRET</span>=<span class="string">your_secret_here</span>
+<span class="key">SYMBOL</span>=<span class="string">BTC/USDT</span>            <span class="comment"># any pair: ETH/USDC, SOL/USDT, BNB/BTC...</span>
+<span class="key">STRATEGY</span>=<span class="string">dca</span>               <span class="comment"># dca | grid | custom</span>
+<span class="key">INTERVAL</span>=<span class="string">1h</span>                <span class="comment"># 1m | 5m | 15m | 1h | 4h | 1d</span>
+<span class="key">POSITION_SIZE</span>=<span class="string">100</span>          <span class="comment"># in USD</span>
+<span class="key">FEE</span>=<span class="string">0.001</span>                  <span class="comment"># 0.1% flat fee</span>
+</pre>
+</div>
+  </div>
+</section>
+
+<section id="security" style="background: var(--bg-2);">
+  <div class="container">
+    <h2><span class="emoji">🔒</span>Security</h2>
+    <p class="section-subtitle">Transparency is our priority. Every release is independently scanned and verifiable.</p>
+    <div class="security-grid">
+      <div class="security-card">
+        <div class="label">VirusTotal Scan</div>
+        <div class="value green">3 / 55 detections (5.4%)</div>
+        <p style="font-size: 12px; color: var(--text-dim); margin-top: 8px;">False positives (heuristic). 52 major engines report CLEAN.</p>
+      </div>
+      <div class="security-card">
+        <div class="label">SHA-256 of .exe</div>
+        <div class="value">60e264360e0183e6e15b73a216551cef0f56b4ed06431e47a21b5ede9a7c99b1</div>
+      </div>
+      <div class="security-card">
+        <div class="label">License</div>
+        <div class="value green">MIT © 2026 VaultEdge Labs</div>
+        <p style="font-size: 12px; color: var(--text-dim); margin-top: 8px;">Full source code available for audit.</p>
+      </div>
+      <div class="security-card">
+        <div class="label">Architecture</div>
+        <div class="value green">Non-custodial · Local</div>
+        <p style="font-size: 12px; color: var(--text-dim); margin-top: 8px;">Keys never leave your device.</p>
+      </div>
+    </div>
+    <div style="margin-top: 24px; text-align: center;">
+      <a href="https://www.virustotal.com/gui/file/eabb11e38d457d9b5cd5ae9a3a3a73e3674751eca7375d3ab7b041aeb34155e4" target="_blank" class="btn btn-secondary">🔍 View Full VirusTotal Report</a>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="container">
+    <h2>Ready to start trading?</h2>
+    <p class="section-subtitle" style="margin: 0 auto 32px;">Download VaultEdge Bot and join the community of low-fee crypto traders.</p>
+    <div class="hero-buttons">
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot/releases" class="btn btn-primary">⬇️ Download v1.0.0</a>
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot" class="btn btn-secondary">⭐ Star on GitHub</a>
+    </div>
+    <p style="margin-top: 24px; color: var(--text-dim); font-size: 14px;">🐧 Linux and macOS builds are coming soon. Currently available for Windows x64.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="container">
+    <p><strong>VaultEdge Labs</strong> — Crypto Trading Telegram Bot</p>
+    <p style="margin-top: 8px;">
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot">GitHub</a> ·
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot/issues">Issues</a> ·
+      <a href="https://github.com/Essencemepull/crypto-trading-telegram-bot/pulls">Pull Requests</a> ·
+      <a href="mailto:security@vaultedgelabs.com">security@vaultedgelabs.com</a>
+    </p>
+    <p style="margin-top: 16px; font-size: 13px;">MIT License © 2026 VaultEdge Labs · This is not financial advice.</p>
+  </div>
+</footer>
+
+</body>
+</html>

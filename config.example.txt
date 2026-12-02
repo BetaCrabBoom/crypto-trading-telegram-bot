@@ -1,0 +1,11 @@
+# VaultEdge Bot Configuration
+# Copy this file to config.txt and fill in your values.
+
+EXCHANGE=binance
+API_KEY=your_key_here
+API_SECRET=your_secret_here
+SYMBOL=BTC/USDT
+STRATEGY=dca
+INTERVAL=1h
+POSITION_SIZE=100
+TELEGRAM_TOKEN=your_telegram_bot_token_here
