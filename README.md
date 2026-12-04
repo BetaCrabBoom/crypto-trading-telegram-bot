@@ -155,6 +155,9 @@ BTC, ETH, USDT, USDC, SOL, BNB, XRP, DOGE, ADA, TRX, LTC, DOT, AVAX, MATIC — a
 **Is it safe?**
 Yes — the bot is non-custodial and your keys stay local. Read-only API keys are enough. Always verify the SHA-256 in [SECURITY.md](SECURITY.md) before running the .exe.
 
+**Why does my antivirus flag the .exe?**
+The build is an unsigned PyInstaller bundle, so a handful of engines flag it on heuristics (`trojan.dbabur`, `abtrojan`, `antivm`, generic "Trojan"). This is expected and not a virus — verify the SHA-256 in [SECURITY.md](SECURITY.md) to confirm the exact build.
+
 **Windows only?**
 The prebuilt `.exe` is Windows x64. On Linux/macOS run it from source (see Quick Start).
 
@@ -178,9 +181,14 @@ Binance, Bybit, OKX, Kraken, Coinbase.
 
 ## 🔒 Security
 
-VirusTotal report, SHA-256 of the release binary and how to verify it are kept in [SECURITY.md](SECURITY.md) and updated with every release.
+Unsigned PyInstaller builds always trigger a few heuristic antivirus flags — this is **within the normal range** for packed Python executables and does not mean the file is malicious. Common labels are `trojan.dbabur`, `abtrojan`, `antivm` and generic "Trojan" heuristics; none are signature matches.
 
-Report issues to **security@vaultedgelabs.com**.
+Don't trust the name — verify the hash:
+
+- **SHA-256** and **VirusTotal report** are kept in [SECURITY.md](SECURITY.md) and updated with every release.
+- Check it yourself: `certutil -hashfile VaultEdge-Bot.exe SHA256`
+
+The bot is non-custodial — keys stay in `config.txt`, funds stay on the exchange. Read-only API permissions are enough. Report issues to **security@vaultedgelabs.com**.
 
 ## 📬 Contact
 
