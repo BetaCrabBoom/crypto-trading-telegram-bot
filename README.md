@@ -10,43 +10,66 @@
   </a>
   <img src="https://img.shields.io/badge/version-1.0.0-blue?style=for-the-badge" alt="Version">
   <img src="https://img.shields.io/badge/license-MIT-green?style=for-the-badge" alt="License">
-  <img src="https://img.shields.io/badge/platform-Windows%20(x64)%20%7C%20Linux%20%26%20macOS%20soon-orange?style=for-the-badge" alt="Platform">
+  <img src="https://img.shields.io/badge/platform-Windows%20(x64)-orange?style=for-the-badge" alt="Platform">
   <img src="https://img.shields.io/badge/python-3.10%2B-yellow?style=for-the-badge&logo=python" alt="Python">
   <img src="https://img.shields.io/github/stars/BetaCrabBoom/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Stars">
-  <img src="https://img.shields.io/github/issues/BetaCrabBoom/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Issues">
   <img src="https://img.shields.io/github/forks/BetaCrabBoom/crypto-trading-telegram-bot?style=for-the-badge&logo=github" alt="Forks">
 </p>
 
-Automated crypto trading bot with low-fee transfers, configurable strategies, and multi-exchange support. Trade major cryptocurrencies on Binance, Bybit, OKX, Kraken, and Coinbase via Telegram. Fast, secure, non-custodial trading tool for Windows, Linux, and macOS.
+<p align="center">
+  <b>Actively maintained — last update December 2026</b>
+</p>
 
-## 📌 Description
+Telegram crypto trading bot for Binance, Bybit, OKX, Kraken and Coinbase. Run an automated grid bot or DCA bot on any trading pair directly from a Telegram chat — no web dashboard, no sign-up. Flat 0.1% fee on every trade, non-custodial (your API keys stay on your machine), built-in stop-loss and a paper-trading mode to test strategies before risking real funds.
 
-**VaultEdge Crypto Trading Bot** is a lightweight, open-source automated trading tool that serves as a low-fee alternative to cryptocurrency exchanges. It supports DCA, grid trading, arbitrage, and custom strategy plugins across major exchanges. All operations run locally on your machine — your API keys never leave your device.
+VaultEdge is a lightweight, open-source alternative to trading straight on an exchange. DCA, grid trading and custom strategy plugins run locally; the Telegram interface handles orders, notifications and status. It works with any pair the exchange lists — BTC/USDT, ETH/USDC, SOL/USDT and more — across spot and (where supported) futures.
+
+Open source, MIT-licensed, Windows x64 `.exe` or run from source in Python. Verify the SHA-256 in [SECURITY.md](SECURITY.md) before launching.
+
+> 📸 *Bot preview screenshot goes here.*
+
+## 💎 Why VaultEdge?
+
+- **Flat 0.1% fee** — no monthly fee, no hidden charges, same rate on every pair and exchange.
+- **Non-custodial** — API keys stay on your machine and are never uploaded by the trading logic.
+- **5 major exchanges** — Binance, Bybit, OKX, Kraken, Coinbase from one interface.
+- **Open source** — MIT-licensed, verify the hash, read the code.
 
 ## 💎 Low-Fee Trading
 
-Transparent fee structure with no hidden charges. Every transfer and trade uses a consistent low commission, regardless of amount, coin, network, or exchange.
+Transparent fee structure with no hidden charges. Every trade uses the same flat 0.1% commission, regardless of amount, coin or exchange.
 
-| Amount | Typical Fee |
-|--------|-------------|
+| Amount | Fee |
+|--------|-----|
 | $1,000 | ~$1 |
 | $10,000 | ~$10 |
 | $100,000 | ~$100 |
 
-Compared to standard exchange fees (0.5%–2%), this represents significant savings per transaction.
+That is **up to 90% cheaper** than typical exchange fees (1%–2%). No monthly fee, no per-pair surcharge.
 
 ## ✨ Key Features
 
 - Automated trading with configurable strategies (DCA, Grid, Custom)
-- Low-fee crypto transfers via Telegram
+- Flat 0.1% low fee on every trade
 - **Multi-exchange support** — Binance, Bybit, OKX, Kraken, Coinbase
 - Built-in risk management and stop-loss
 - Paper trading / backtesting mode
 - Non-custodial — keys stay local
 - Telegram notifications and operations
-- **Supports multiple trading pairs** — not limited to BTC/USDT
+- **Any trading pair** — not limited to BTC/USDT
 
 ## 🚀 Quick Start
+
+### From release (end users)
+
+1. Go to [Releases](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot/releases)
+2. Download the latest `.exe` for Windows x64
+3. Extract the archive and open `config.txt`
+4. Fill in your exchange API keys (read-only permissions are enough to start)
+5. Run `VaultEdge-Bot.exe`
+6. Open the Telegram bot chat and start trading
+
+> ⚠️ On first launch Windows may show a SmartScreen warning — click **"More info" → "Run anyway"**. This is normal for unsigned apps. Verify the SHA-256 in [SECURITY.md](SECURITY.md) first.
 
 ### From source (developers)
 
@@ -59,31 +82,18 @@ Compared to standard exchange fees (0.5%–2%), this represents significant savi
     # Edit config.txt with your API keys
     python main.py
 
-### From release (end users)
-
-1. Go to [Releases](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot/releases)
-2. Download the latest `.exe` file for your OS
-3. Run it and follow the on-screen instructions
-4. Open the Telegram bot chat and start trading!
-
-> 📝 Linux and macOS builds are in development. Currently available for Windows x64.
-
 ## ⚙️ Configuration
 
-After downloading the archive, you'll find a `config.txt` file inside.
-
-### Quick setup:
+After extracting the archive you'll find a `config.txt` file inside.
 
 1. Open `config.txt` in any text editor (Notepad, VS Code, etc.)
-2. Replace the placeholder values with your actual credentials
+2. Replace `your_key_here` / `your_secret_here` with your actual credentials (read-only API permissions are enough)
 3. Save the file
 4. Run `VaultEdge-Bot.exe`
-   > ⚠️ On first launch Windows may show a SmartScreen warning —
-   > click "More info" → "Run anyway". This is normal for unsigned apps.
 
-### Example configuration:
+### Example configuration
 
-The values below are examples — change them to any supported exchange and any trading pair:
+Values are examples — change them to any supported exchange and any trading pair:
 
     EXCHANGE=binance        # binance | bybit | okx | kraken | coinbase
     API_KEY=your_key_here   # get from your exchange → API Management
@@ -92,10 +102,11 @@ The values below are examples — change them to any supported exchange and any 
     STRATEGY=dca            # dca | grid | custom
     INTERVAL=1h             # 1m | 5m | 15m | 1h | 4h | 1d
     POSITION_SIZE=100       # in USD
+    FEE=0.001               # 0.1% flat fee
 
 ### 🏦 Supported Exchanges
 
-You can connect the bot to **any of these exchanges** — just change the `EXCHANGE` value in `config.txt`:
+Change the `EXCHANGE` value in `config.txt`:
 
 | Exchange | Spot | Futures |
 |----------|------|---------|
@@ -107,7 +118,7 @@ You can connect the bot to **any of these exchanges** — just change the `EXCHA
 
 ### 🔄 Trading Pairs
 
-You can trade **multiple cryptocurrency pairs** supported by your exchange. Just change `SYMBOL` in `config.txt`:
+Change `SYMBOL` in `config.txt` to trade any pair your exchange supports:
 
 | Pair | Base | Quote |
 |------|------|-------|
@@ -124,48 +135,52 @@ The bot adapts automatically to any valid pair.
 
 1. Log in to your exchange account
 2. Go to **API Management** (usually in Settings)
-3. Create a new API key with **Spot Trading** permissions
-4. (Optional) Enable **Futures** permissions if you plan to trade derivatives
-5. Copy `API_KEY` and `API_SECRET` into your `config.txt` file
+3. Create a new API key with **Spot Trading** permissions (read-only is enough to start)
+4. (Optional) Enable **Futures** permissions for derivatives
+5. Copy `API_KEY` and `API_SECRET` into `config.txt`
 6. ⚠️ **Never share your API keys publicly!**
 
 ## 📋 Supported Cryptocurrencies
 
-- Bitcoin (BTC)
-- Ethereum (ETH)
-- Tether (USDT / USDC)
-- Solana (SOL)
-- Binance Coin (BNB)
-- XRP, DOGE, ADA, TRX, LTC, DOT, AVAX, MATIC
-- And many more — list constantly expanding
+BTC, ETH, USDT, USDC, SOL, BNB, XRP, DOGE, ADA, TRX, LTC, DOT, AVAX, MATIC — and many more. Any pair your exchange lists works.
 
 ## 🧪 Development
 
-    # Install dev dependencies
     pip install -r requirements.txt
-
-    # Run tests
     pytest tests/
+    python main.py --dry-run   # no real orders
 
-    # Run in dry-run mode (no real orders)
-    python main.py --dry-run
+## ❓ FAQ
+
+**Is it safe?**
+Yes — the bot is non-custodial and your keys stay local. Read-only API keys are enough. Always verify the SHA-256 in [SECURITY.md](SECURITY.md) before running the .exe.
+
+**Windows only?**
+The prebuilt `.exe` is Windows x64. On Linux/macOS run it from source (see Quick Start).
+
+**What's the fee?**
+A flat 0.1% per trade. No monthly fee, no hidden charges.
+
+**Do I need to trust you with my funds?**
+No — funds stay on your exchange account. The bot only places orders via API keys.
+
+**Which exchanges are supported?**
+Binance, Bybit, OKX, Kraken, Coinbase.
 
 ## ⚠️ Disclaimer
 
-- This project is provided "as is" without warranties.
-- The authors are not responsible for any financial losses, transaction errors, or network failures.
-- Always verify the SHA-256 hash before running executable files.
-- Never enter your seed phrases or private keys into unverified systems.
-- This is not financial advice.
-- Use at your own risk. Test with paper trading before using real funds.
+- Provided "as is" without warranties.
+- The authors are not responsible for financial losses, transaction errors or network failures.
+- Always verify the SHA-256 hash before running executables.
+- Never enter seed phrases or private keys into unverified systems.
+- Not financial advice. Test in paper-trading mode before using real funds.
+- Use at your own risk.
 
 ## 🔒 Security
 
-- **VirusTotal scan**: https://www.virustotal.com/gui/file/eabb11e38d457d9b5cd5ae9a3a3a73e3674751eca7375d3ab7b041aeb34155e4
-- **Result**: 3/55 detections (5.4%) — within normal range for unsigned applications
-- **False positives**: ESET GenKryptik (heuristic), Ikarus AntiVM (PyInstaller unpacker), Google (generic)
-- **52 major antiviruses**: CLEAN (Kaspersky, BitDefender, Avast, Malwarebytes, Sophos, etc.)
-- **SHA-256 of .exe**: `60E264360E0183E6E15B73A216551CEF0F56B4ED06431E47A21B5EDE9A7C99B1`
+VirusTotal report, SHA-256 of the release binary and how to verify it are kept in [SECURITY.md](SECURITY.md) and updated with every release.
+
+Report issues to **security@vaultedgelabs.com**.
 
 ## 📬 Contact
 
@@ -175,7 +190,7 @@ The bot adapts automatically to any valid pair.
 
 ## 🤝 Contributing
 
-Contributions to **code, documentation, translations, bug reports, and feature requests** are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). For major changes, open an issue first to discuss your idea.
+Contributions to code, docs, translations, bug reports and feature requests are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md). Open an issue first for major changes.
 
 👉 [Issues](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot/issues) | [Pull Requests](https://github.com/BetaCrabBoom/crypto-trading-telegram-bot/pulls)
 
@@ -187,4 +202,4 @@ MIT © VaultEdge Labs
 
 ## 🔎 SEO Keywords
 
-crypto trading bot, telegram crypto bot, low fee crypto transfer, automated crypto trading, cryptocurrency exchange, bitcoin trading bot, ETH trading bot, USDT transfer, Solana bot, crypto trading tool, BTC wallet bot, crypto automation github, defi bot, any crypto pair trading, multi-exchange bot, open source trading bot, python trading bot, ccxt bot
+crypto trading bot, telegram trading bot, binance bot, binance trading bot, bybit bot, okx bot, kraken bot, coinbase bot, grid bot, grid trading bot, dca bot, dca strategy, algorithmic trading, arbitrage bot, crypto bot, trading bot, automated crypto trading, non-custodial trading bot, low fee crypto bot, crypto trading telegram, telegram crypto bot, python trading bot, windows crypto bot, self-hosted trading bot, open source trading bot, spot trading bot, futures trading bot, btc/usdt bot, eth/usdc bot, sol/usdt bot
