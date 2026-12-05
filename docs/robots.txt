@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://essencemepull.github.io/crypto-trading-telegram-bot/sitemap.xml
+Sitemap: https://betacrabboom.github.io/crypto-trading-telegram-bot/sitemap.xml
